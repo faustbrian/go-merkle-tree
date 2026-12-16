@@ -1,4 +1,12 @@
 {
   "schema_version": 2,
-  "entries": []
+  "entries": [
+    {
+      "rule_id": "context/no-background",
+      "path": "snapshot_encoding.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "77e049e818b133c809c6590dc16bc5190d6b356bf047c144259bad61a54cf9b4",
+      "count": 1
+    }
+  ]
 }
