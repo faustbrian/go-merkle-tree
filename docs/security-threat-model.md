@@ -27,9 +27,8 @@ The library does not perform authentication or authorization of a publisher.
 
 Owned public consumers include the executable examples and external-package
 tests in this repository. The only direct source dependency found in the
-Golib sibling inventory is the blank import in
-`go-library-tools/release/compatibility-consumer/consumer_test.go`, pinned to
-v1.0.0. No runtime reverse consumer was found in that inventory. Applications
+sibling-repository inventory was a blank import in a release
+compatibility-consumer test, pinned to v1.0.0. No runtime reverse consumer was found in that inventory. Applications
 outside the inventory remain responsible for their own integration policies.
 
 ## Boundary and hostile-input matrix
@@ -81,8 +80,8 @@ requires a new threat-model boundary rather than inheriting this verdict.
 
 ## Supply chain, authority review, and release verdict
 
-The owned workflow delegates to immutable go-library-tools v1.4.0 source and
-fails its stable Required job when selected CI fails. There are no package-local
+The owned workflow runs the repository's own checks with tools pinned in
+`tools/go.mod` and fails its stable Required job when any check fails. There are no package-local
 scanner suppressions in production source. The repository's shared secret-scan
 configuration includes path-specific corpus exceptions, which must not be
 expanded to cover application payloads or private credentials.

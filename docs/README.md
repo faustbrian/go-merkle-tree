@@ -32,7 +32,6 @@ supported public contract.
 
 ## Reference and maintenance
 
-- [Source documentation audit](source-documentation-audit.md)
 - [Benchmarks](benchmarks.md)
 - [Profile compatibility](compatibility.md)
 - [Compatibility policy](../COMPATIBILITY.md)
@@ -43,8 +42,3 @@ supported public contract.
 - [Contribution guide](../CONTRIBUTING.md)
 - [Release history](../CHANGELOG.md)
 - [License](../LICENSE)
-
-## Ecosystem navigation
-
-See the [versioned Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md) for package
-selection, explicit ownership, and compatibility guidance.
